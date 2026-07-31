@@ -1,0 +1,6 @@
+@Formatura.Api_HostAddress = http://localhost:5259
+
+GET {{Formatura.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

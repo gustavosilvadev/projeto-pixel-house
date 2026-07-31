@@ -1,0 +1,17 @@
+bin/
+obj/
+
+.vs/
+.vscode/
+
+*.user
+*.suo
+
+.env
+.env.*
+
+.config/dotnet-tools.json.user
+
+TestResults/
+
+artifacts/

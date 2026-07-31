@@ -1,0 +1,16 @@
+services:
+  pixelhousedb:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: pixelhousedb
+    environment:
+      ACCEPT_EULA: "Y"
+      MSSQL_SA_PASSWORD: ${MSSQL_SA_PASSWORD}
+      MSSQL_PID: Developer
+    ports:
+      - "1434:1433"
+    volumes:
+      - pixelhouse_sql_data:/var/opt/mssql
+    restart: always
+
+volumes:
+  pixelhouse_sql_data:
